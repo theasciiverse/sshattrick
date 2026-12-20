@@ -1,15 +1,8 @@
-> **Play it with Asciiverse.** With [av](https://asciiverse.sh), the Asciiverse
-> client:
->
-> ```
-> av install sshattrick
-> av play sshattrick
-> ```
->
-> This edition also plays right in your terminal: against the computer, or
-> with a friend on your local network, who joins with plain `ssh`. Run
-> `sshattrick --help` for the options; `sshattrick --server` is the server
-> alone, as described below. The original README follows.
+<p align="center"><a href="https://asciiverse.sh"><img src="https://asciiverse.sh/img/logo.png" alt="Asciiverse: where text comes alive" width="396"></a></p>
+
+> Part of [Asciiverse](https://asciiverse.sh), a free collection of over 400 terminal games and programs, old and new, installed and launched by one small client, [av](https://asciiverse.sh/get-av.html). To play this one: `av install sshattrick`
+
+The original README follows.
 
 # ssHattrick
 
