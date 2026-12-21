@@ -2,7 +2,7 @@
 
 This is the Asciiverse packaging of [ssHattrick](https://github.com/ricott1/sshattrick)
 by ricott1 (GPL-3.0; its engine, `sshattrick-core`, MIT or Apache-2.0),
-built from upstream's main as of 0.2.1. Upstream is the `upstream` remote;
+built from upstream's main as of 0.2.2. Upstream is the `upstream` remote;
 the `asciiverse` branch carries the changes below. The fix and the
 computer player are worth offering upstream.
 
